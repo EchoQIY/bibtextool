@@ -1,0 +1,5 @@
+{
+  "name": "dblp-bibtex-tool-electron",
+  "private": true,
+  "type": "commonjs"
+}
