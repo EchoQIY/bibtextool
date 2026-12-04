@@ -29,15 +29,9 @@ npm run dev
 - 点击「生成 BibTeX」预览并下载 `.bib` 文件
 - 设置里可配置引用键规则和导出字段
 
-### Windows 桌面版
+### Windows 
 
-```bash
-# 本地开发预览（Electron 加载本地后端 + 前端）
-npm run electron:dev
 
-# 打包 Windows 安装包（NSIS，输出到 release-build/）
-npm run dist
-```
 
 桌面版安装后即可使用，无需手动启动前后端。
 
