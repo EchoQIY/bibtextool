@@ -1,6 +1,5 @@
 # DBLP 文献管理 & BibTeX 生成工具
 
-利用 DBLP 检索文献，批量加入列表，一键导出标准 BibTeX 文件。提供 Web 版与 Windows 桌面版两种使用方式。
 
 ## 使用教程
 
