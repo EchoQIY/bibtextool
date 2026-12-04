@@ -7,7 +7,6 @@
 ### 环境要求
 
 - Node.js 18+
-- 浏览器（用于下载 DBLP 数据文件）
 
 ### 快速开始
 
@@ -70,8 +69,3 @@ server/data/dblp.xml.gz
 
 重新下载最新 `dblp.xml.gz` 覆盖原文件，删除旧的 `dblp_index.db`，重启后端即可重建。
 
-## 开源协议
-
-本项目代码采用 [MIT License](LICENSE) 开源。
-
-数据来自 [DBLP](https://dblp.org)，遵循其开放数据许可（[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。
